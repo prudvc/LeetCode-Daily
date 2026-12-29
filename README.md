@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/prudvc/LeetCode-Daily/tree/master/2104-sum-of-subarray-ranges) |
 | [2306-naming-a-company](https://github.com/prudvc/LeetCode-Daily/tree/master/2306-naming-a-company) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/prudvc/LeetCode-Daily/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudvc/LeetCode-Daily/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Hash Table
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2306-naming-a-company](https://github.com/prudvc/LeetCode-Daily/tree/master/2306-naming-a-company) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudvc/LeetCode-Daily/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Enumeration
 |  |
 | ------- |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/prudvc/LeetCode-Daily/tree/master/0907-sum-of-subarray-minimums) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudvc/LeetCode-Daily/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Stack
 |  |
 | ------- |
@@ -51,4 +54,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prudvc/LeetCode-Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudvc/LeetCode-Daily/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudvc/LeetCode-Daily/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudvc/LeetCode-Daily/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
