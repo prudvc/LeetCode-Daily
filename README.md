@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/prudvc/LeetCode-Daily/tree/master/0041-first-missing-positive) |
 | [0907-sum-of-subarray-minimums](https://github.com/prudvc/LeetCode-Daily/tree/master/0907-sum-of-subarray-minimums) |
+| [0992-subarrays-with-k-different-integers](https://github.com/prudvc/LeetCode-Daily/tree/master/0992-subarrays-with-k-different-integers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prudvc/LeetCode-Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/prudvc/LeetCode-Daily/tree/master/2104-sum-of-subarray-ranges) |
 | [2306-naming-a-company](https://github.com/prudvc/LeetCode-Daily/tree/master/2306-naming-a-company) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/prudvc/LeetCode-Daily/tree/master/0041-first-missing-positive) |
+| [0992-subarrays-with-k-different-integers](https://github.com/prudvc/LeetCode-Daily/tree/master/0992-subarrays-with-k-different-integers) |
 | [2306-naming-a-company](https://github.com/prudvc/LeetCode-Daily/tree/master/2306-naming-a-company) |
 ## String
 |  |
@@ -66,4 +68,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudvc/LeetCode-Daily/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Sliding Window
+|  |
+| ------- |
+| [0992-subarrays-with-k-different-integers](https://github.com/prudvc/LeetCode-Daily/tree/master/0992-subarrays-with-k-different-integers) |
+## Counting
+|  |
+| ------- |
+| [0992-subarrays-with-k-different-integers](https://github.com/prudvc/LeetCode-Daily/tree/master/0992-subarrays-with-k-different-integers) |
 <!---LeetCode Topics End-->
