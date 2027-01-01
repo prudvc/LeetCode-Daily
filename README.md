@@ -77,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/prudvc/LeetCode-Daily/tree/master/0992-subarrays-with-k-different-integers) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prudvc/LeetCode-Daily/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prudvc/LeetCode-Daily/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
