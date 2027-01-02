@@ -17,10 +17,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/prudvc/LeetCode-Daily/tree/master/0041-first-missing-positive) |
 | [0992-subarrays-with-k-different-integers](https://github.com/prudvc/LeetCode-Daily/tree/master/0992-subarrays-with-k-different-integers) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prudvc/LeetCode-Daily/tree/master/1796-second-largest-digit-in-a-string) |
 | [2306-naming-a-company](https://github.com/prudvc/LeetCode-Daily/tree/master/2306-naming-a-company) |
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/prudvc/LeetCode-Daily/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prudvc/LeetCode-Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2306-naming-a-company](https://github.com/prudvc/LeetCode-Daily/tree/master/2306-naming-a-company) |
 ## Bit Manipulation
